@@ -20,7 +20,7 @@
     "ffmpeg": "^0.0.4",
     "greetings": "^1.0.0",
     "he": "^1.2.0",
-    "node-fetch": "^2.6.1",
+    "node-fetch": "^2.6.7",
     "openai": "^3.2.1",
     "opusscript": "^0.0.8",
     "pokedex-promise-v2": "^4.1.1",
